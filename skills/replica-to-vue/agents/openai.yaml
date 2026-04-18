@@ -1,0 +1,4 @@
+interface:
+  display_name: "Replica to Vue"
+  short_description: "Port React components to Vue 3 safely"
+  default_prompt: "Use $replica-to-vue to recreate this React component as an idiomatic Vue 3 component, audit dependencies, and note any parity gaps."
