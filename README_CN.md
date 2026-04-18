@@ -2,7 +2,7 @@
 
 [English](./README.md) | **中文**
 
-这个仓库用于存放可复用的 Codex skills。当前技能统一放在 [skills](./skills) 目录下，每个 skill 都以独立文件夹存在，核心说明写在 `SKILL.md`，面向人的补充介绍写在各自的 `README.md`。
+这个仓库用于存放可复用的 AI agent skills。当前技能统一放在 [skills](./skills) 目录下，每个 skill 都以独立文件夹存在，核心工作流写在 `SKILL.md`，面向人的补充介绍写在各自的 `README.md`。
 
 ## 当前 Skills
 

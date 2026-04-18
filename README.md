@@ -2,7 +2,7 @@
 
 **English** | [中文](./README_CN.md)
 
-This repository contains reusable Codex skills. Skills live under [skills](./skills), with each skill stored in its own folder. The machine-facing workflow lives in `SKILL.md`, while the human-facing introduction and usage notes live in `README.md`.
+This repository contains reusable agent skills for AI coding workflows. Skills live under [skills](./skills), with each skill stored in its own folder. The machine-facing workflow lives in `SKILL.md`, while the human-facing introduction and usage notes live in `README.md`.
 
 ## Available Skills
 

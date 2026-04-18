@@ -2,7 +2,7 @@
 
 **English** | [中文](./README_CN.md)
 
-`replica-to-vue` is a Codex skill for recreating existing React components, small frontend plugins, and headless component families as idiomatic Vue 3 implementations. The goal is not to translate React syntax line by line. The goal is to rebuild the behavior, API intent, and integration surface in a way that fits Vue 3.
+`replica-to-vue` is a reusable skill for AI coding agents that recreate existing React components, small frontend plugins, and headless component families as idiomatic Vue 3 implementations. The goal is not to translate React syntax line by line. The goal is to rebuild the behavior, API intent, and integration surface in a way that fits Vue 3.
 
 ## Good Fit
 
@@ -50,7 +50,7 @@ pnpx skills add hooray/skills --skill='replica-to-vue' -g
 
 ## How to Use
 
-Invoke the skill explicitly with `$replica-to-vue`, then provide a repository URL, package path, or code snippet.
+If your agent runtime supports explicit skill invocation, call the skill with `$replica-to-vue`, then provide a repository URL, package path, or code snippet. Otherwise, reference the skill by name or path using your platform's normal skill-loading mechanism.
 
 Example 1: port from a GitHub repository
 
@@ -101,7 +101,7 @@ Common pattern mappings:
 
 ## Files in This Skill
 
-- [SKILL.md](./SKILL.md): the machine-facing workflow used by Codex
+- [SKILL.md](./SKILL.md): the machine-facing workflow used by the skill runtime or agent
 - [references/react-to-vue-mapping.md](./references/react-to-vue-mapping.md): React-to-Vue pattern mapping guidance
 - [references/dependency-audit.md](./references/dependency-audit.md): dependency review and replacement rules
 - [references/parity-checklist.md](./references/parity-checklist.md): final parity checklist before delivery

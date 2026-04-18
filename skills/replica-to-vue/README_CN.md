@@ -2,12 +2,12 @@
 
 [English](./README.md) | **中文**
 
-`replica-to-vue` 是一个专门用于“复刻 Vue 组件”的 Codex skill。它的目标不是把 React 语法逐行翻译成 Vue，而是基于源码、文档、示例和测试，把一个现有 React 组件或小型插件迁移成符合 Vue 3 习惯的实现。
+`replica-to-vue` 是一个面向 AI coding agent 的通用 skill，专门用于“复刻 Vue 组件”。它的目标不是把 React 语法逐行翻译成 Vue，而是基于源码、文档、示例和测试，把一个现有 React 组件或小型插件迁移成符合 Vue 3 习惯的实现。
 
 它特别适合下面这些场景：
 
-- 给一个 GitHub 仓库链接，让 Codex 复刻其中的组件或子包。
-- 给一段 React 代码片段，让 Codex 推断缺失上下文并输出 Vue 3 版本。
+- 给一个 GitHub 仓库链接，让 agent 复刻其中的组件或子包。
+- 给一段 React 代码片段，让 agent 推断缺失上下文并输出 Vue 3 版本。
 - 迁移带第三方依赖的开源组件，并先审查这些依赖是否有 Vue 兼容版本或平替。
 - 迁移 headless 组件族、带 `Portal`/`Content`/`Item` 的组合式 API，或带全局 helper 的小型前端库。
 
@@ -43,7 +43,7 @@ pnpx skills add hooray/skills --skill='replica-to-vue' -g
 
 ## 使用方式
 
-显式调用时，直接在请求里提到 `$replica-to-vue`，并附上仓库链接、子包路径或代码片段。
+如果你的 agent runtime 支持显式调用 skill，可以在请求里提到 `$replica-to-vue`，并附上仓库链接、子包路径或代码片段。如果你的平台不使用这种语法，则按平台自己的 skill 加载方式通过名称或路径引用它。
 
 示例 1：从 GitHub 仓库复刻
 
@@ -94,7 +94,7 @@ Use $replica-to-vue to convert this React component to Vue 3, audit its dependen
 
 ## 仓库内文件说明
 
-- [SKILL.md](./SKILL.md)：给 Codex 的正式工作流说明。
+- [SKILL.md](./SKILL.md)：供 skill runtime 或 agent 使用的正式工作流说明。
 - [references/react-to-vue-mapping.md](./references/react-to-vue-mapping.md)：React 到 Vue 的模式映射。
 - [references/dependency-audit.md](./references/dependency-audit.md)：依赖审计和替换决策规则。
 - [references/parity-checklist.md](./references/parity-checklist.md)：迁移完成前的验收清单。
